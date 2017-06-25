@@ -10,7 +10,9 @@ The user (we will call him Buyer) should be able to anonymously find theaters ne
 - Theater
 - Movies
 - Show Details
+
 A theater plays many movies. 
+
 ### Human users
 - Admin
 - Anonymous user
