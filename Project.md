@@ -15,7 +15,7 @@ A theater plays many movies.
 - Admin
 - Anonymous user
 - Buyers
-- Agents, 
+- Agents 
 ### Admin
 Goals: CRUD 
 - Theaters
