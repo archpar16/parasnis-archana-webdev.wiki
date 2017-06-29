@@ -38,3 +38,9 @@ Goals: Same as anonymous user, also
 Goals: Same as anonymous user, also
 - He should be able to see deals on the tickets and book ticket for a show
 - view the tickets he booked, cancel them.
+
+There are a number of APIs publicly available which can be used to get data about theaters and movies played by them:
+- Dealflicks API v1 documented at http://docs.dealflicks.apiary.io/#
+- Ignyte Movies and Showtimes API 
+- Gracenote developer API 
+of these I might go either with dealflicks or gracenote api since they respond in json format. The final decision will be made based on ease of use of these api.
