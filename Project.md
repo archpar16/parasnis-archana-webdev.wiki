@@ -4,7 +4,7 @@
 Provide a user-friendly website to allow users to book their seats for upcoming movie shows at theaters. 
 
 ## Description 
-The user (we will call him Buyer) should be able to anonymously find theaters near him, search for movies played at those theaters, see their details like date/time, cast etc. He should be able to book tickets for his preferred show. The user must login to book a ticket. Agents can book seats on behalf of buyers, they cannot however list/follow other users. The admin user can list all the existing users in system, create new users, update and delete users. Only admin can create agents and/or other admins.
+The user should be able to anonymously find theaters near him, search for movies played at those theaters, see their details like date/time, cast etc. He should be able to book tickets for his preferred show. The user must login to book a ticket. Agents can book seats on behalf of buyers, they cannot however list/follow other users. The admin user can list all the existing users in system, create new users, update and delete users. Only admin can create agents and/or other admins.
   
 ### Domain objects
 - Theater
@@ -16,7 +16,7 @@ A theater plays many movies.
 ### Human users
 - Admin
 - Anonymous user
-- Buyers
+- User (having logins)
 - Agents 
 ### Admin
 Goals: CRUD 
