@@ -1,5 +1,5 @@
 ## Testcases:
-### 1. User-user interactions : 
+### 1. User - User interactions 
 - on project landing page click on login link at the top right corner - this takes you to login page
 - on login page: login with alice/alice as username/password - this takes you to profile page
 - on profile page - scroll down and click on the green button that says ' Search other users' - this takes you to list of all users in the system 
